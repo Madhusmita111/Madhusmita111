@@ -1,6 +1,6 @@
 # Madhusmita Talukdar
 
-**AI/ML, Data Engineering & Cloud Systems**  
+**Data Engineering & Analytics, AI/ML & Cloud Systems**  
 Computer Science Engineering student at Lovely Professional University · Assam, India
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-madhufolio.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white)](https://madhufolio.vercel.app)
@@ -15,7 +15,7 @@ I build practical, end-to-end systems across **data engineering**, **applied mac
 
 ---
 
-### Selected Projects
+<!-- ### Selected Projects
 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -26,12 +26,12 @@ I build practical, end-to-end systems across **data engineering**, **applied mac
 | **GraphRAG DevOps** | End-to-end GraphRAG AI application with automated provisioning and CI/CD delivery | FastAPI, Docker, Kubernetes, Terraform, Jenkins | [Repo](https://github.com/Madhusmita111/graphrag-devop-project) |
 | **Smart URL Safety** | Phishing URL detection with 30+ engineered features and XGBoost (97% accuracy) | Python, XGBoost, Flask | [Repo](https://github.com/Madhusmita111/smart-url-safety-checker) |
 
----
+--- -->
 
 ### Core Stack
 
-- **Languages:** Python, SQL, C++, TypeScript / JavaScript
-- **Data Engineering & Analytics:** PySpark, dbt, Apache Airflow, Kafka, Pandas, Power BI
-- **AI & Machine Learning:** Scikit-learn, XGBoost, TensorFlow, LangChain, GraphRAG
-- **Backend & Cloud:** FastAPI, Flask, AWS (Lambda, DynamoDB, EventBridge, SNS, API Gateway, CDK), Docker, Kubernetes, Terraform, Jenkins
+- **Languages:** Python, SQL, C++
+- **Data Engineering & Analytics:** PySpark, dbt, Apache Airflow, Kafka, Pandas, NumPy, Matplotlib, Seaborn, Power BI, Excel
+- **AI & Machine Learning:** Scikit-learn, XGBoost, LangChain, GraphRAG
+- **Backend & Cloud:** FastAPI, Flask, AWS, Docker, Kubernetes, Terraform, Jenkins
 - **Databases:** PostgreSQL, MySQL, MongoDB, Amazon DynamoDB
