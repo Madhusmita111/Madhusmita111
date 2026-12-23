@@ -1,6 +1,6 @@
 #  Madhusmita Talukdar
 
-### Data Engineering · AI/ML · Analytics · Cloud Systems
+#### Data Engineering · AI/ML · Analytics · Cloud Systems
 
 
 <p align="center">
@@ -89,7 +89,7 @@ My work sits at the intersection of data engineering, applied machine learning, 
 
 ---
 
-##  Find Me Around the Web
+####  Find Me Around the Web
 
 <p align="center">
   <a href="https://madhufolio.vercel.app">Portfolio</a> •
