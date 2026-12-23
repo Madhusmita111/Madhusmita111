@@ -1,9 +1,7 @@
-#  Madhusmita Talukdar
+<h1 align="center">Madhusmita Talukdar</h1>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Data+Engineering+%E2%9A%99%EF%B8%8F;AI%2FML+%26+Intelligent+Systems+%F0%9F%A4%96;Analytics+%26+Business+Intelligence+%F0%9F%93%8A;Cloud+%26+DevOps+Engineering+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
-  </a>
+  Data Engineering · AI/ML · Analytics · Cloud Systems
 </p>
 
 
